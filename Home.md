@@ -6,7 +6,7 @@ Document support :
  * https://github.com/Esri/geoportal-server/wiki/Installation-Version-1.2.5#Windows
  * https://github.com/Esri/geoportal-server/wiki/How-to-Set-Up-an-Esri-Geoportal-Server-on-Linux
 
->>Avertissement : les logins et les mots de passe ont été effacés dans le fichier de configuration
+>Avertissement : les logins et les mots de passe ont été effacés dans le fichier de configuration
 
 ####Etape 1
 Installation de tomcat (cf. installation par la DSI)
@@ -28,3 +28,6 @@ L'ensemble des fichiers contenus dans ce dépôt sont soit des nouveaux fichiers
 4. le dossier "tomcat/webapps/geoportal/WEB-INF/classes/gpt/gxe" contient les éléments de l'interface de saisie.
  
 
+# PS :
+A noter également l'importance dans la configuration de Tomcat du ficher : 
+tomcat/conf/Catalina/localhost/geoportal.xml
